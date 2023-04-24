@@ -23,7 +23,7 @@ Function |  Input |  Output |
  GetBanglaMonthName | 12 | ডিসেম্বর |
  ```
  ```
- GetBanglaDayName | 4 | বৃহস্পতিবার |
+ GetBanglaDayName | 7 | বৃহস্পতিবার |
  ```
 
 
