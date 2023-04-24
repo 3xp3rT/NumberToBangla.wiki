@@ -1,4 +1,4 @@
-# .Net package to get English number to (Bangla digits or Bangla word), Bangla month name ,Bangla dayname, Bangla money in (word or digits or comma-separate) for .Net Core. 
+.Net package to get English number to (Bangla digits or Bangla word), Bangla month name ,Bangla dayname, Bangla money in (word or digits or comma-separate) for .Net Core. 
 _Maximum possible number to covert in Bangla word is 999999999999999_
 
 ## Example,
